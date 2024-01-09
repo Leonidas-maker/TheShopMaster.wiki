@@ -1,6 +1,6 @@
 # Table of Contents
 
-<details>
+<details open>
   <summary>Clean Code Policy</summary>
   
   ### Introduction
