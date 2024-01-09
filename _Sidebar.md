@@ -1,8 +1,15 @@
 # Table of Contents
 
-## [[Clean Code Policy]]
+<details>
+  <summary>Clean Code Policy</summary>
+  
+  ### Introduction
+  1. Brief Introduction
+  2.[[Purpose of the Documentation]]
+  3. Project Overview
+     * First
+     * Second
 
-### Introduction 
-
-* [[Purpose of the Documentation]]
-
+  ### TypeScript React Native Guidelines
+  1. Code Structure
+</details>
