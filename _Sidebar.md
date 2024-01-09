@@ -5,7 +5,7 @@
   
   ### Introduction
   1. Brief Introduction
-  2.[[Purpose of the Documentation]]
+  2. [[Purpose of the Documentation]]
   3. Project Overview
      * First
      * Second
